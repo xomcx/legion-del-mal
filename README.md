@@ -1,4 +1,4 @@
-![Estático](https://img.shields.io/badge/Legion_del_Mal-Activa-blue)
+![Estático](https://img.shields.io/badge/Legion_del_Mal_Ultima_Versión-Activa-blue)
 
 ![Con logo](https://img.shields.io/badge/Git-2.45-F05032?style=for-the-badge&logo=git&logoColor=white)
 
