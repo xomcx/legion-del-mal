@@ -6,7 +6,7 @@
 ![Release](https://img.shields.io/github/v/release/xomcx/legion-del-mal)
 ![Issues](https://img.shields.io/github/issues/xomcx/legion-del-mal)
 ![Último commit](https://img.shields.io/github/last-commit/xomcx/legion-del-mal)
-![Licencia](https://img.shields.io/github/license/xomcx/legion-del-mal?cacheSeconds=60)
+![Licencia](https://img.shields.io/github/license/xomcx/legion-del-mal?v=2)
 
 # 🦹‍♂️ La Legión del Mal
 
